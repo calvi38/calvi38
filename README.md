@@ -34,6 +34,6 @@ At FAU, I reviewed research on whether members of Congress with military experie
 
 ## Professional interests
 
-I welcome opportunities to connect with professionals in intelligence analysis, national security, geospatial analysis, data analytics, and technology.
+I’m available immediately for full-time work. I welcome opportunities to connect with professionals in intelligence analysis, national security, geospatial analysis, data analytics, and technology.
 
 *All projects described here are personal or academic. No classified, restricted, or government-sensitive material is shared through this profile.*
