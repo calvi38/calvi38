@@ -8,7 +8,7 @@ I'm an Army National Guard all-source intelligence analyst and a political scien
 
 ## Education & experience
 
-- **Florida Atlantic University** — B.A. in Political Science (in progress); President's List.
+- **Florida Atlantic University** — B.A. in Political Science (expected spring 2027); President's List.
 - **Cochise College** — A.A.S. in Intelligence Operations Studies; GPA 3.92/4.00; academic honors.
 - **U.S. Army Intelligence Analyst Course (35F10)** — Honor Graduate.
 - **Army National Guard** — Intelligence Analyst (35F); all-source research, analytical writing, threat assessment, and briefing.
@@ -24,11 +24,13 @@ I'm an Army National Guard all-source intelligence analyst and a political scien
 
 ## Selected projects
 
-- **Mission Creep Scenario** — An interactive educational simulation of U.S. foreign policy decision-making, developed for an FAU course. It explores how limited objectives can expand over time.
-- **Military experience and bipartisanship in Congress** — Academic research examining the relationship between military experience and legislative cooperation.
-- **Embedded systems concepts** — Personal design and prototyping interests involving ESP32 microcontrollers, GPS interfaces, and offline communications.
+- [Vehicle telemetry analysis](https://github.com/calvi38/obd-log-analyzer) — I built a Python command-line tool to explore vehicle sensor readings from offline CSV logs.
+- [One More Flight](https://github.com/calvi38/one-more-flight) — I designed an interactive HTML and JavaScript simulation for an FAU foreign policy course. Players decide when an evacuation should end as new demands emerge.
+- [OFFGRID packet codec](https://github.com/calvi38/offgrid-packet-codec) — I prototyped text framing and CRC-32 error detection in Python for an offline messaging concept.
 
-This profile will grow as I publish appropriately scoped, public-facing projects and reproducible research.
+## Academic research
+
+At FAU, I reviewed research on whether members of Congress with military experience are more likely to cooperate across party lines.
 
 ## Professional interests
 
